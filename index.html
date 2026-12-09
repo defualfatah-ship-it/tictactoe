@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kumpulan Game</title>
+<meta name="description" content="Kumpulan game sederhana: Tic-Tac-Toe, tembak-tembakan, sniper, dan kuis Islami.">
+<style>
+:root{--bg:#f3efe6;--card:#fffdf6;--text:#1f2d29;--muted:#66756f;--line:#d9cfae;--accent:#0f5c4d}
+@media (prefers-color-scheme:dark){:root{--bg:#10171c;--card:#1a252c;--text:#eef2f4;--muted:#94a3ad;--line:#2a3a44;--accent:#5cc8d9}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif}
+main{max-width:520px;margin:0 auto;padding:24px 16px}
+h1{text-align:center;margin:0 0 4px;color:var(--accent)}
+p.sub{text-align:center;color:var(--muted);margin:0 0 20px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+a.g{display:block;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:18px 10px;text-align:center;text-decoration:none;color:var(--text);font-weight:700}
+a.g:hover,a.g:focus-visible{border-color:var(--accent);outline:none}
+a.g span{display:block;font-size:2.2rem;margin-bottom:6px}
+</style>
+</head>
+<body>
+<main>
+  <h1>Kumpulan Game</h1>
+  <p class="sub">Pilih game yang ingin kamu mainkan</p>
+  <div class="grid">
+    <a class="g" href="tic-tac-toe/"><span>⭕</span>Tic-Tac-Toe</a>
+    <a class="g" href="tembak-meteor/"><span>🚀</span>Tembak Meteor</a>
+    <a class="g" href="tembak-robot/"><span>🔫</span>Tembak Robot</a>
+    <a class="g" href="sniper-jarak-jauh/"><span>🎯</span>Sniper Jarak Jauh</a>
+    <a class="g" href="kuis-islami/"><span>🕌</span>Kuis Islami</a>
+    <a class="g" href="tangkap-jawaban/"><span>🌙</span>Tangkap Jawaban</a>
+  </div>
+</main>
+</body>
+</html>
